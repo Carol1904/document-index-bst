@@ -23,3 +23,28 @@ A command-line document indexing application built in Python using a **Binary Se
 document-index-bst/
 ├── document_index.py
 └── README.md
+
+
+How to Run
+Ensure you have Python 3 installed.
+
+Clone the repository and enter the project directory:
+
+Bash
+git clone [https://github.com/Carol1904/document-index-bst.git](https://github.com/Carol1904/document-index-bst.git)
+cd document-index-bst
+Run the application:
+
+Bash
+python document_index.py
+CLI Menu Options
+Plaintext
+=== Document Index System (BST) ===
+1. Add a new document
+2. Search document by ID
+3. Edit document by ID
+4. Delete document by ID
+5. List documents - In-order (sorted by ID)
+6. List documents - Pre-order (Root -> Left -> Right)
+7. List documents - Post-order (Left -> Right -> Root)
+0. Exit
